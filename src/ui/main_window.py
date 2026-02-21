@@ -27,9 +27,9 @@ from PySide6.QtWidgets import (
     QStyle,
 )
 
-from core.config import OUTPUT_DIR, save_output_dir
-from services.downloader import DownloadOptions, MediaInfo, PlaylistItem, YtDlpDownloader
-from utils.validators import is_valid_url
+from src.core.config import OUTPUT_DIR, save_output_dir
+from src.services.downloader import DownloadOptions, MediaInfo, PlaylistItem, YtDlpDownloader
+from src.utils.validators import is_valid_url
 
 
 class MainWindow(QMainWindow):

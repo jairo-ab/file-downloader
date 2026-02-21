@@ -9,6 +9,10 @@ O File Downloader foi criado para simplificar o download de conteudos de platafo
 - configuracao persistente de pasta de destino
 - experiencia desktop (Windows) com build para `.exe`
 
+## Preview
+![Preview 1](img1.png)
+![Preview 2](img2.png)
+
 ## Principais Funcionalidades
 - Validacao de URL antes do download
 - Visualizacao e selecao de itens de playlist
